@@ -1,4 +1,5 @@
  Phân chia theo cụm chức năng / vai trò (Xuyên suốt 4 mốc)
+ 
 1.TRAN THI QUYNH (2551261076) — Nhóm trưởng
 
 Quản lý chung: Tạo repo GitHub (main, dev), review & merge Pull Request, nộp báo cáo các mốc trên LMS, tổng hợp kiểm thử cuối kỳ.
