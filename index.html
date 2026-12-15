@@ -1,1 +1,364 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sử Việt Hào Hùng — Hành trình ngàn năm</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="#dau-moc">Dòng thời gian</a>
+        <a href="#chang-duong">Văn hoá</a>
+        <a href="#nhan-vat">Nhân vật</a>
+        <a href="#thu-vien">Kho tư liệu</a>
+        <a href="pages/auth.html">Đăng nhập / Đăng ký</a>
+        <a href="pages/admin-users.html">Quản trị</a>
+      </nav>
+      <div class="header-tools">
+        <span class="role-chip">Khách</span>
+        <a class="btn btn-ghost small" href="pages/auth.html">Đăng ký</a>
+        <a class="btn btn-primary small" href="pages/auth.html">Đăng nhập</a>
+      </div>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <p class="overline">01 · Di sản văn hoá — Trăm triệu trái tim</p>
+        <h1 id="hero-heading">Hành Trình Ngàn Năm — <em>Lịch Sử Việt</em> Trong Tầm Tay.</h1>
+        <p class="hero-sub">
+          Khám phá hơn bốn nghìn năm dựng nước và giữ nước qua những dấu mốc, nhân vật và câu chuyện được kể lại bằng tiếng Việt của hôm nay.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#dau-moc">Bắt đầu chuyến phiêu lưu →</a>
+          <a class="btn btn-ghost" href="#tra-cuu-su">Tra cứu trục thời gian</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Các dấu mốc tiêu biểu">
+      <div class="ticker-track">
+        <span><b>✦</b>40 · Hai Bà Trưng dựng cờ Mê Linh</span>
+        <span><b>✦</b>938 · Ngô Quyền thắng Bạch Đằng</span>
+        <span><b>✦</b>968 · Đinh Bộ Lĩnh dẹp loạn 12 sứ quân</span>
+        <span><b>✦</b>1010 · Dời đô về Thăng Long</span>
+        <span><b>✦</b>1288 · Trần Hưng Đạo — Bạch Đằng lần ba</span>
+        <span><b>✦</b>1789 · Quang Trung đại phá quân Thanh</span>
+        <span><b>✦</b>1954 · Điện Biên Phủ lừng lẫy năm châu</span>
+      </div>
+    </div>
+
+    <section class="section" id="tra-cuu-su" aria-labelledby="search-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Không gian công khai · Khách</p>
+          <h2 id="search-heading">Tra cứu dòng thời gian</h2>
+          <p class="sub">Tìm nhanh sự kiện, năm lịch sử hoặc giai đoạn mà không cần đăng nhập.</p>
+        </div>
+      </div>
+
+      <form class="filter-bar" aria-label="Bộ lọc dòng thời gian">
+        <div class="field">
+          <label for="q-keyword">Từ khóa hoặc năm</label>
+          <input id="q-keyword" name="q" type="search" placeholder="Ví dụ: 938, Bạch Đằng, Điện Biên Phủ, Hai Bà Trưng..." />
+        </div>
+        <div class="field">
+          <label for="q-era">Chặng lịch sử</label>
+          <select id="q-era" name="era">
+            <option value="all">Tất cả các chặng</option>
+            <option value="ancient">Hồng Bàng &amp; Bắc thuộc</option>
+            <option value="early-ind">Ngô – Đinh – Tiền Lê</option>
+            <option value="ly-tran-ho">Lý – Trần – Hồ</option>
+            <option value="modern">Lê – Nguyễn &amp; Cận hiện đại</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="q-sort">Sắp xếp</label>
+          <select id="q-sort" name="sort">
+            <option value="asc">Cũ đến mới</option>
+            <option value="desc">Mới đến cũ</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Tra cứu</button>
+      </form>
+
+      <div class="states-section" aria-label="Các trạng thái giao diện tra cứu">
+        <p class="small muted">Trạng thái giao diện (Rỗng · Đang tải · Thành công · Lỗi):</p>
+        <div class="states-grid">
+          <div class="state-box state-empty">
+            <p class="state-title">Trạng thái Rỗng</p>
+            <p class="state-desc">Chưa có dấu mốc lịch sử nào khớp với từ khóa hoặc chặng bạn đang chọn.</p>
+            <button type="button" class="btn btn-light small">Xem tất cả dấu mốc</button>
+          </div>
+          <div class="state-box state-loading" role="status" aria-live="polite">
+            <p class="state-title">Trạng thái Đang tải</p>
+            <p class="state-desc">Đang tổng hợp dữ liệu dòng thời gian và tư liệu lịch sử...</p>
+          </div>
+          <div class="state-box state-success">
+            <p class="state-title">Trạng thái Thành công</p>
+            <p class="state-desc">Đã hiển thị 7 dấu mốc tiêu biểu từ thời dựng nước đến thế kỷ XX.</p>
+          </div>
+          <div class="state-box state-error" role="alert">
+            <p class="state-title">Trạng thái Lỗi</p>
+            <p class="state-desc">Không thể tải dữ liệu dòng thời gian lúc này. Vui lòng thử lại.</p>
+            <button type="button" class="btn btn-primary small">Thử lại</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dau-moc" aria-labelledby="milestones-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Khám phá theo dòng lịch sử</p>
+          <h2 id="milestones-heading">Dấu mốc hào hùng</h2>
+          <p class="sub">Từ buổi đầu dựng nước đến những trang sử chói lọi của thế kỷ XX.</p>
+        </div>
+        <a class="section-link" href="#thu-vien">Toàn bộ bài học →</a>
+      </div>
+
+      <div class="milestones">
+        <article class="ms-card">
+          <span class="ms-year">40 – 43 CN</span>
+          <h3 class="ms-title">Khởi nghĩa Hai Bà Trưng</h3>
+          <p class="ms-desc">Tô Định bạo tàn — hai chị em phất cờ, hạ 65 thành.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">938</span>
+          <h3 class="ms-title">Chiến thắng Bạch Đằng</h3>
+          <p class="ms-desc">Ngô Quyền đánh tan quân Nam Hán, chấm dứt Bắc thuộc.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">968</span>
+          <h3 class="ms-title">Đinh Bộ Lĩnh thống nhất</h3>
+          <p class="ms-desc">Dẹp loạn 12 sứ quân, lập nên nước Đại Cồ Việt.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">1010</span>
+          <h3 class="ms-title">Dời đô Thăng Long</h3>
+          <p class="ms-desc">Lý Thái Tổ ban Chiếu dời đô, mở thời đại mới.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">1225</span>
+          <h3 class="ms-title">Nhà Trần thành lập</h3>
+          <p class="ms-desc">Vương triều ba lần đánh tan quân Nguyên – Mông.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">1288</span>
+          <h3 class="ms-title">Bạch Đằng lần thứ ba</h3>
+          <p class="ms-desc">Trần Quốc Tuấn đóng cọc, thiêu thuyền quân Nguyên.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">1789</span>
+          <h3 class="ms-title">Ngọc Hồi – Đống Đa</h3>
+          <p class="ms-desc">Quang Trung đại phá quân Thanh mùa xuân Kỷ Dậu.</p>
+        </article>
+        <article class="ms-card">
+          <span class="ms-year">1954</span>
+          <h3 class="ms-title">Chiến dịch Điện Biên Phủ</h3>
+          <p class="ms-desc">56 ngày đêm lừng lẫy năm châu, chấn động địa cầu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="chang-duong" aria-labelledby="eras-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Bốn chặng son</p>
+          <h2 id="eras-heading">Dòng chảy của một dân tộc</h2>
+        </div>
+      </div>
+
+      <div class="era-grid">
+        <article class="era-card">
+          <div class="era-years">TRƯỚC CN – 40</div>
+          <h3>Hồng Bàng &amp; Bắc thuộc</h3>
+          <p>Từ truyền thuyết Lạc Long Quân – Âu Cơ, nước Văn Lang đến hơn một nghìn năm đấu tranh chống ách đô hộ phương Bắc.</p>
+          <span class="era-count">7 dấu mốc</span>
+        </article>
+        <article class="era-card">
+          <div class="era-years">938 – 1009</div>
+          <h3>Ngô – Đinh – Tiền Lê</h3>
+          <p>Kỷ nguyên độc lập bắt đầu từ chiến thắng Bạch Đằng; Đinh Bộ Lĩnh thống nhất, Lê Hoàn đánh Tống giữ yên bờ cõi.</p>
+          <span class="era-count">5 dấu mốc</span>
+        </article>
+        <article class="era-card">
+          <div class="era-years">1010 – 1407</div>
+          <h3>Lý – Trần – Hồ</h3>
+          <p>Thăng Long thành kinh đô, Quốc tử giám mở, ba lần đánh tan Nguyên – Mông và những trang sử văn hiến rạng ngời.</p>
+          <span class="era-count">8 dấu mốc</span>
+        </article>
+        <article class="era-card">
+          <div class="era-years">1428 – NAY</div>
+          <h3>Lê – Nguyễn &amp; Cận hiện đại</h3>
+          <p>Từ Lam Sơn tụ nghĩa đến Điện Biên Phủ và công cuộc đổi mới — dòng chảy lịch sử vẫn tiếp tục được viết tiếp.</p>
+          <span class="era-count">9 dấu mốc</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="nhan-vat" aria-labelledby="people-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Gương mặt của lịch sử</p>
+          <h2 id="people-heading">Nhân vật để nhớ</h2>
+        </div>
+      </div>
+
+      <div class="people-grid">
+        <article class="person">
+          <div class="mono">TB</div>
+          <div class="years">40 – 43 CN</div>
+          <h3>Hai Bà Trưng</h3>
+          <p>Trưng Trắc và Trưng Nhị — ngọn lửa đầu tiên của tinh thần độc lập trong thời kỳ Bắc thuộc.</p>
+          <a href="#dau-moc">Xem dấu mốc liên quan →</a>
+        </article>
+        <article class="person">
+          <div class="mono">NQ</div>
+          <div class="years">898 – 944</div>
+          <h3>Ngô Quyền</h3>
+          <p>Người dùng bãi cọc Bạch Đằng kết thúc hơn một nghìn năm Bắc thuộc, mở kỷ nguyên độc lập.</p>
+          <a href="#dau-moc">Xem dấu mốc liên quan →</a>
+        </article>
+        <article class="person">
+          <div class="mono">TQT</div>
+          <div class="years">1228 – 1300</div>
+          <h3>Trần Quốc Tuấn</h3>
+          <p>Hưng Đạo Đại Vương — tác giả đại thắng Bạch Đằng 1288, biểu tượng của nghệ thuật quân sự Việt Nam.</p>
+          <a href="#dau-moc">Xem dấu mốc liên quan →</a>
+        </article>
+        <article class="person">
+          <div class="mono">VNG</div>
+          <div class="years">1911 – 2013</div>
+          <h3>Võ Nguyên Giáp</h3>
+          <p>Đại tướng Tổng Tư lệnh — người trực tiếp chỉ huy Chiến dịch Điện Biên Phủ lừng lẫy năm châu.</p>
+          <a href="#dau-moc">Xem dấu mốc liên quan →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="thu-vien" aria-labelledby="lessons-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Kho tư liệu</p>
+          <h2 id="lessons-heading">Bài học nổi bật</h2>
+          <p class="sub">Ba bài học trọng tâm — đọc, ghi nhớ và tự kiểm tra theo từng phân hệ.</p>
+        </div>
+      </div>
+
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <div class="lesson-tag">Cận – hiện đại · 1954</div>
+          <h3>Chiến dịch Điện Biên Phủ</h3>
+          <p>56 ngày đêm lừng lẫy năm châu, chấn động địa cầu — trận đánh kết liễu chiến lược quân sự của thực dân Pháp.</p>
+          <span class="era-count">6 phần học · ~6 phút đọc</span>
+          <a class="btn btn-light small" href="pages/auth.html">Đăng nhập để học →</a>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-tag">Ngô – Đinh – Tiền Lê · 938</div>
+          <h3>Chiến thắng Bạch Đằng</h3>
+          <p>Ngô Quyền và bãi cọc trên sông — trận thủy chiến chấm dứt thời kỳ Bắc thuộc, mở ra nền độc lập lâu dài.</p>
+          <span class="era-count">6 phần học · ~5 phút đọc</span>
+          <a class="btn btn-light small" href="pages/auth.html">Đăng nhập để học →</a>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-tag">Hồng Bàng &amp; Bắc thuộc · 40 – 43</div>
+          <h3>Khởi nghĩa Hai Bà Trưng</h3>
+          <p>Tiếng trống Mê Linh vang dậy, hai chị em hạ 65 thành, mở đầu truyền thống đấu tranh của phụ nữ Việt Nam.</p>
+          <span class="era-count">6 phần học · ~5 phút đọc</span>
+          <a class="btn btn-light small" href="pages/auth.html">Đăng nhập để học →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="khong-gian" aria-labelledby="roles-heading">
+      <div class="section-head">
+        <div class="grow">
+          <p class="overline">Học theo vai</p>
+          <h2 id="roles-heading">Không gian của mỗi người</h2>
+          <p class="sub">Mỗi vai trò có khu vực và chức năng riêng trong hệ thống.</p>
+        </div>
+      </div>
+
+      <div class="role-grid">
+        <article class="role-card">
+          <h3>Khách</h3>
+          <ul>
+            <li>Tổng quan khoá Lịch sử, giai đoạn nổi bật</li>
+            <li>Tra cứu trục thời gian công khai</li>
+            <li>Đăng ký tài khoản học sinh hoặc giáo viên</li>
+          </ul>
+          <a class="btn btn-light small" href="pages/auth.html">Đăng ký / Đăng nhập</a>
+        </article>
+        <article class="role-card">
+          <h3>Học sinh</h3>
+          <ul>
+            <li>3 bài học hoàn chỉnh, 6 phần mỗi bài</li>
+            <li>Đánh dấu tiến độ, tự kiểm tra cuối bài</li>
+            <li>Nhận bài tập, nộp bài và xem nhận xét</li>
+          </ul>
+          <a class="btn btn-light small" href="pages/auth.html">Vào cổng Học sinh</a>
+        </article>
+        <article class="role-card">
+          <h3>Giáo viên</h3>
+          <ul>
+            <li>3 giáo án hoàn chỉnh, xuất file để dạy</li>
+            <li>Giao bài kèm hạn nộp cho từng lớp</li>
+            <li>Chấm điểm và gửi phản hồi cho học sinh</li>
+          </ul>
+          <a class="btn btn-light small" href="pages/auth.html">Vào cổng Giáo viên</a>
+        </article>
+        <article class="role-card">
+          <h3>Quản trị viên</h3>
+          <ul>
+            <li>Quản lý tài khoản, khoá hoặc mở người dùng</li>
+            <li>Duyệt hoặc từ chối nội dung gửi lên</li>
+            <li>Theo dõi nhật ký hoạt động hệ thống</li>
+          </ul>
+          <a class="btn btn-light small" href="pages/admin-users.html">Mở trang Quản trị</a>
+        </article>
+      </div>
+    </section>
+
+    <div class="quote-band">
+      <aside class="quote-card" aria-label="Trích dẫn">
+        <div class="mark">“</div>
+        <blockquote>Dân ta phải biết sử ta, cho tường gốc tích nước nhà Việt Nam.</blockquote>
+        <cite>HỒ CHÍ MINH</cite>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+        <p>
+          Một không gian số để người Việt trẻ đọc lại lịch sử nước nhà — chậm rãi, chỉn chu và đầy tự hào. Nội dung biên soạn phục vụ học tập phổ thông.
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Liên kết chân trang">
+        <a href="#dau-moc">Dòng thời gian</a>
+        <a href="#thu-vien">Bài học</a>
+        <a href="pages/auth.html">Đăng nhập</a>
+        <a href="pages/admin-users.html">Quản trị</a>
+      </nav>
+    </div>
+    <div class="footer-inner-bottom">
+      <div class="footer-bottom">
+        <span>© 2026 Sử Việt Hào Hùng · Dự án nhóm CSE122</span>
+        <span>Chính sách bảo mật · Điều khoản sử dụng</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
