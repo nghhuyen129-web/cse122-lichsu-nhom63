@@ -1,1 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập &amp; Đăng ký — Sử Việt Hào Hùng</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="../index.html">Trang chủ</a>
+        <a href="../index.html#dau-moc">Dòng thời gian</a>
+        <a href="../index.html#thu-vien">Kho tư liệu</a>
+        <a href="auth.html" class="active">Đăng nhập / Đăng ký</a>
+        <a href="admin-users.html">Quản trị</a>
+      </nav>
+      <div class="header-tools">
+        <span class="role-chip">Khách</span>
+        <a class="btn btn-ghost small" href="../index.html">Về trang chủ</a>
+      </div>
+    </div>
+  </header>
 
+  <main class="workspace">
+    <section class="dash-band" aria-labelledby="auth-heading">
+      <div class="grow">
+        <p class="overline">Xác thực tài khoản · Sử Việt Hào Hùng</p>
+        <h1 id="auth-heading">Đăng Nhập Hoặc Tạo Tài Khoản Mới</h1>
+        <p class="sub">
+          Chọn đúng vai trò (Học sinh, Giáo viên hoặc Quản trị viên) để truy cập không gian học tập, giảng dạy và quản trị hệ thống.
+        </p>
+      </div>
+      <span class="badge open">Cổng truy cập</span>
+    </section>
+
+    <div class="two-col">
+      <section class="panel" aria-labelledby="login-heading">
+        <h2 id="login-heading">Đăng nhập</h2>
+        <p class="psub">Sử dụng tài khoản đã đăng ký hoặc tài khoản vai trò của hệ thống.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="login-role">Vai trò đăng nhập</label>
+            <select id="login-role" name="role">
+              <option value="student">Học sinh</option>
+              <option value="teacher">Giáo viên</option>
+              <option value="admin">Quản trị viên</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="login-email">Email hoặc tên đăng nhập</label>
+            <input id="login-email" name="email" type="text" required placeholder="ví dụ: minhanh@svhh.edu" />
+          </div>
+
+          <div class="field">
+            <label for="login-password">Mật khẩu</label>
+            <input id="login-password" name="password" type="password" required placeholder="Nhập mật khẩu..." />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Đăng nhập</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="signup-heading">
+        <h2 id="signup-heading">Đăng ký tài khoản</h2>
+        <p class="psub">Dành cho khách muốn tạo tài khoản học sinh hoặc giáo viên.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="signup-role">Vai trò đăng ký</label>
+            <select id="signup-role" name="role">
+              <option value="student">Học sinh</option>
+              <option value="teacher">Giáo viên</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="signup-name">Họ và tên</label>
+            <input id="signup-name" name="fullname" type="text" required placeholder="Ví dụ: Nguyễn Văn A" />
+          </div>
+
+          <div class="field">
+            <label for="signup-email">Email</label>
+            <input id="signup-email" name="email" type="email" required placeholder="ten@svhh.edu" />
+          </div>
+
+          <div class="field">
+            <label for="signup-class">Lớp (nếu là học sinh)</label>
+            <select id="signup-class" name="class">
+              <option value="11A1">11A1</option>
+              <option value="11A2">11A2</option>
+              <option value="11C1">11C1</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="signup-password">Mật khẩu</label>
+            <input id="signup-password" name="password" type="password" required placeholder="Tối thiểu 6 ký tự" />
+          </div>
+
+          <div class="field">
+            <label for="signup-password-confirm">Nhập lại mật khẩu</label>
+            <input id="signup-password-confirm" name="password_confirm" type="password" required placeholder="Nhập lại mật khẩu" />
+          </div>
+
+          <button type="submit" class="btn btn-light btn-full">Tạo tài khoản</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="panel" aria-label="Các trạng thái giao diện xác thực">
+      <h2>Trạng thái biểu mẫu (Rỗng · Đang tải · Thành công · Lỗi)</h2>
+      <p class="psub">Khung hiển thị đủ 4 trạng thái giao diện theo yêu cầu Mốc 2.</p>
+
+      <div class="states-grid">
+        <div class="state-box state-empty">
+          <p class="state-title">Trạng thái Rỗng</p>
+          <p class="state-desc">Chưa có thông tin đăng nhập hoặc biểu mẫu chưa được điền.</p>
+        </div>
+        <div class="state-box state-loading" role="status" aria-live="polite">
+          <p class="state-title">Trạng thái Đang tải</p>
+          <p class="state-desc">Đang kiểm tra thông tin tài khoản và phân quyền truy cập...</p>
+        </div>
+        <div class="state-box state-success">
+          <p class="state-title">Trạng thái Thành công</p>
+          <p class="state-desc">Xác thực hợp lệ, sẵn sàng chuyển hướng vào không gian làm việc.</p>
+        </div>
+        <div class="state-box state-error" role="alert">
+          <p class="state-title">Trạng thái Lỗi</p>
+          <p class="state-desc">Email hoặc mật khẩu chưa chính xác, hoặc tài khoản đang bị khoá.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+        <p>Nền tảng học tập lịch sử Việt Nam — Nhóm 63 (CSE122).</p>
+      </div>
+      <nav class="footer-links" aria-label="Liên kết chân trang">
+        <a href="../index.html">Trang chủ</a>
+        <a href="admin-users.html">Quản lý tài khoản</a>
+        <a href="admin-moderation.html">Kiểm duyệt tư liệu</a>
+      </nav>
+    </div>
+    <div class="footer-inner-bottom">
+      <div class="footer-bottom">
+        <span>© 2026 Sử Việt Hào Hùng · Nhóm 63</span>
+        <span>Hỗ trợ học tập môn Lịch sử</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
