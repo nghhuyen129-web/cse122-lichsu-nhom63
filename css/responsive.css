@@ -1,1 +1,95 @@
+@media (max-width: 1020px) {
+  .main-nav {
+    gap: 14px;
+  }
 
+  .milestones,
+  .era-grid,
+  .people-grid,
+  .role-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lesson-grid,
+  .two-col,
+  .states-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .header-inner {
+    height: auto;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .header-tools {
+    margin-left: auto;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+
+  .kpis {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  body {
+    font-size: 15px;
+  }
+
+  .brand-text {
+    font-size: 1rem;
+  }
+
+  .milestones,
+  .era-grid,
+  .people-grid,
+  .lesson-grid,
+  .role-grid,
+  .kpis,
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .section,
+  .workspace {
+    padding-top: 32px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .dash-band,
+  .panel,
+  .quote-card {
+    padding: 20px 18px;
+  }
+
+  .role-chip {
+    display: none;
+  }
+
+  .hero-inner {
+    padding: 44px 16px 56px;
+  }
+
+  table.admin {
+    min-width: 620px;
+  }
+}
