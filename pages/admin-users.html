@@ -1,1 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý tài khoản — Quản trị · Sử Việt Hào Hùng</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="../index.html">Trang chủ</a>
+        <a href="auth.html">Đăng nhập / Đăng ký</a>
+        <a href="admin-users.html" class="active">Quản lý tài khoản</a>
+        <a href="admin-moderation.html">Kiểm duyệt tư liệu</a>
+      </nav>
+      <div class="header-tools">
+        <span class="role-chip">Quản trị viên</span>
+        <a class="btn btn-ghost small" href="../index.html">Trang chủ</a>
+      </div>
+    </div>
+  </header>
 
+  <main class="workspace">
+    <section class="dash-band" aria-labelledby="admin-users-heading">
+      <div class="grow">
+        <p class="overline">Không gian quản trị · Quản trị viên</p>
+        <h1 id="admin-users-heading">Quản Lý Tài Khoản Người Dùng</h1>
+        <p class="sub">
+          Theo dõi danh sách học sinh, giáo viên và quản trị viên; khoá hoặc mở khoá tài khoản và kiểm soát trạng thái hoạt động.
+        </p>
+      </div>
+      <span class="badge open">Hệ thống ổn định</span>
+    </section>
+
+    <section class="kpis" aria-label="Thống kê tài khoản">
+      <div class="kpi">
+        <b>10</b>
+        <span>Tổng tài khoản</span>
+      </div>
+      <div class="kpi">
+        <b>9</b>
+        <span>Đang hoạt động</span>
+      </div>
+      <div class="kpi">
+        <b>1</b>
+        <span>Đã khoá</span>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="user-list-heading">
+      <h2 id="user-list-heading">Danh sách tài khoản</h2>
+      <p class="psub">Lọc nhanh theo tên/email, vai trò hoặc trạng thái tài khoản.</p>
+
+      <form class="filter-bar" aria-label="Bộ lọc tài khoản">
+        <div class="field">
+          <label for="user-search">Tìm kiếm</label>
+          <input id="user-search" name="q" type="search" placeholder="Tìm theo họ tên hoặc email..." />
+        </div>
+        <div class="field">
+          <label for="user-role">Vai trò</label>
+          <select id="user-role" name="role">
+            <option value="all">Tất cả vai trò</option>
+            <option value="student">Học sinh</option>
+            <option value="teacher">Giáo viên</option>
+            <option value="admin">Quản trị viên</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="user-status">Trạng thái</label>
+          <select id="user-status" name="status">
+            <option value="all">Tất cả</option>
+            <option value="active">Hoạt động</option>
+            <option value="locked">Đã khoá</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Lọc</button>
+      </form>
+
+      <div class="table-wrap">
+        <table class="admin">
+          <thead>
+            <tr>
+              <th>Họ tên</th>
+              <th>Email</th>
+              <th>Vai trò</th>
+              <th>Lớp</th>
+              <th>Trạng thái</th>
+              <th class="text-right">Thao tác</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Minh Anh</b></td>
+              <td class="muted">minhanh@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A1</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Hải Yến</b></td>
+              <td class="muted">haiyen@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A2</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Bảo Trâm</b></td>
+              <td class="muted">baotram@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A1</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Trần Gia Hân</b></td>
+              <td class="muted">giahan@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A1</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Phạm Quốc Khánh</b></td>
+              <td class="muted">quockhanh@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A1</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Lê Thu Hà</b></td>
+              <td class="muted">thuha@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11C1</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Nguyễn Đức Duy</b></td>
+              <td class="muted">ducduy@svhh.edu</td>
+              <td>Học sinh</td>
+              <td>11A2</td>
+              <td><span class="badge red">Đã khoá</span></td>
+              <td class="text-right"><button type="button" class="btn btn-light small">Mở khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Cô Ngọc Anh</b></td>
+              <td class="muted">ngocanh@svhh.edu</td>
+              <td>Giáo viên</td>
+              <td>—</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Thầy Quốc Bảo</b></td>
+              <td class="muted">quocbao@svhh.edu</td>
+              <td>Giáo viên</td>
+              <td>—</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><button type="button" class="btn danger small">Khoá</button></td>
+            </tr>
+            <tr>
+              <td><b>Hoàng Long</b> <span class="badge blue">Quản trị</span></td>
+              <td class="muted">admin@svhh.edu</td>
+              <td>Quản trị viên</td>
+              <td>—</td>
+              <td><span class="badge done">Hoạt động</span></td>
+              <td class="text-right"><span class="muted small">Tài khoản hiện tại</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="states-section" aria-label="Các trạng thái quản lý tài khoản">
+        <p class="small muted">Trạng thái giao diện (Rỗng · Đang tải · Thành công · Lỗi):</p>
+        <div class="states-grid">
+          <div class="state-box state-empty">
+            <p class="state-title">Trạng thái Rỗng</p>
+            <p class="state-desc">Không tìm thấy tài khoản nào phù hợp với bộ lọc hiện tại.</p>
+          </div>
+          <div class="state-box state-loading" role="status" aria-live="polite">
+            <p class="state-title">Trạng thái Đang tải</p>
+            <p class="state-desc">Đang tải danh sách tài khoản và đồng bộ trạng thái người dùng...</p>
+          </div>
+          <div class="state-box state-success">
+            <p class="state-title">Trạng thái Thành công</p>
+            <p class="state-desc">Đã cập nhật trạng thái tài khoản và ghi nhận vào nhật ký hệ thống.</p>
+          </div>
+          <div class="state-box state-error" role="alert">
+            <p class="state-title">Trạng thái Lỗi</p>
+            <p class="state-desc">Không thể thay đổi trạng thái tài khoản. Vui lòng thử lại sau.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+        <p>Khu vực quản trị tài khoản — Sử Việt Hào Hùng (Nhóm 63).</p>
+      </div>
+      <nav class="footer-links" aria-label="Liên kết chân trang">
+        <a href="../index.html">Trang chủ</a>
+        <a href="auth.html">Đăng nhập / Đăng ký</a>
+        <a href="admin-moderation.html">Kiểm duyệt tư liệu</a>
+      </nav>
+    </div>
+    <div class="footer-inner-bottom">
+      <div class="footer-bottom">
+        <span>© 2026 Sử Việt Hào Hùng · Nhóm 63</span>
+        <span>Quản trị hệ thống</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
