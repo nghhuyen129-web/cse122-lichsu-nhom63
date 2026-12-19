@@ -1,0 +1,44 @@
+@media (max-width: 620px) {
+  body {
+    font-size: 15px;
+  }
+
+  .brand-text {
+    font-size: 1rem;
+  }
+
+  .milestones,
+  .era-grid,
+  .people-grid,
+  .lesson-grid,
+  .role-grid,
+  .kpis,
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .section,
+  .workspace {
+    padding-top: 32px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .dash-band,
+  .panel,
+  .quote-card {
+    padding: 20px 18px;
+  }
+
+  .role-chip {
+    display: none;
+  }
+
+  .hero-inner {
+    padding: 44px 16px 56px;
+  }
+
+  table.admin {
+    min-width: 620px;
+  }
+}
