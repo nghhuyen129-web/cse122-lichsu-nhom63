@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Không gian Giáo viên — Sử Việt Hào Hùng</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng giáo viên">
+        <a href="../index.html">Trang chủ</a>
+        <a href="student.html">Học sinh</a>
+        <a href="teacher.html" class="active">Giáo án &amp; Chấm bài</a>
+        <a href="admin-users.html">Quản trị</a>
+      </nav>
+      <div class="header-tools">
+        <span class="role-chip">Giáo viên</span>
+        <a class="btn btn-ghost small" href="auth.html">Đổi tài khoản</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="dash-band" aria-labelledby="teacher-heading">
+      <div class="grow">
+        <p class="overline">Không gian giảng dạy · Giáo viên</p>
+        <h1 id="teacher-heading">Giáo Án, Giao Bài Tập &amp; Chấm Điểm</h1>
+        <p class="sub">
+          Quản lý giáo án theo chủ đề, giao bài tập kèm hạn nộp cho lớp và chấm điểm, gửi nhận xét cho học sinh.
+        </p>
+      </div>
+      <span class="badge open">3 giáo án sẵn sàng</span>
+    </section>
+
+    <section class="kpis" aria-label="Thống kê giảng dạy">
+      <div class="kpi">
+        <b>3</b>
+        <span>Giáo án chuẩn</span>
+      </div>
+      <div class="kpi">
+        <b>2</b>
+        <span>Bài tập đang mở</span>
+      </div>
+      <div class="kpi">
+        <b>3</b>
+        <span>Bài nộp chờ chấm</span>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel" aria-labelledby="lesson-plans-heading">
+        <h2 id="lesson-plans-heading">Giáo án &amp; Giao bài cho lớp</h2>
+        <p class="psub">Tạo phiếu giao bài mới cho các lớp 11A1, 11A2, 11C1.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="assign-class">Lớp nhận bài</label>
+            <select id="assign-class" name="class_name">
+              <option value="11A1">Lớp 11A1</option>
+              <option value="11A2">Lớp 11A2</option>
+              <option value="11C1">Lớp 11C1</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="assign-title">Tên bài tập / Chủ đề giáo án</label>
+            <input id="assign-title" name="title" type="text" required placeholder="Ví dụ: Phân tích ý nghĩa chiến thắng Bạch Đằng 938" />
+          </div>
+
+          <div class="field">
+            <label for="assign-due">Hạn nộp</label>
+<input id="assign-due" name="due_date" type="date" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Giao bài tập</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="grading-heading">
+        <h2 id="grading-heading">Danh sách bài nộp cần chấm</h2>
+        <p class="psub">Xem bài đã nộp của học sinh và ghi nhận điểm / nhận xét.</p>
+
+        <div class="table-wrap">
+          <table class="admin">
+            <thead>
+              <tr>
+                <th>Học sinh</th>
+                <th>Lớp</th>
+                <th>Bài tập</th>
+                <th>Trạng thái</th>
+                <th class="text-right">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Minh Anh</b></td>
+                <td>11A1</td>
+                <td>Sơ đồ tư duy Điện Biên Phủ</td>
+                <td><span class="badge open">Chờ chấm</span></td>
+                <td class="text-right"><button type="button" class="btn btn-light small">Chấm điểm</button></td>
+              </tr>
+              <tr>
+                <td><b>Hải Yến</b></td>
+                <td>11A2</td>
+                <td>Cảm nhận Bạch Đằng 938</td>
+                <td><span class="badge open">Chờ chấm</span></td>
+                <td class="text-right"><button type="button" class="btn btn-light small">Chấm điểm</button></td>
+              </tr>
+              <tr>
+                <td><b>Bảo Trâm</b></td>
+                <td>11A1</td>
+                <td>Khởi nghĩa Hai Bà Trưng</td>
+                <td><span class="badge done">Đã chấm · 9.0</span></td>
+                <td class="text-right"><button type="button" class="btn btn-light small">Xem lại</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel" aria-label="Các trạng thái trang giáo viên">
+      <h2>Trạng thái trang Giáo viên (Rỗng · Đang tải · Thành công · Lỗi)</h2>
+      <div class="states-grid">
+        <div class="state-box state-empty">
+          <p class="state-title">Trạng thái Rỗng</p>
+          <p class="state-desc">Chưa có bài nộp nào của học sinh đang chờ chấm điểm.</p>
+        </div>
+        <div class="state-box state-loading" role="status" aria-live="polite">
+          <p class="state-title">Trạng thái Đang tải</p>
+          <p class="state-desc">Đang tải danh sách giáo án, lớp học và bài nộp...</p>
+        </div>
+        <div class="state-box state-success">
+          <p class="state-title">Trạng thái Thành công</p>
+          <p class="state-desc">Đã giao bài tập cho lớp hoặc lưu điểm và lời nhận xét thành công.</p>
+        </div>
+        <div class="state-box state-error" role="alert">
+<p class="state-title">Trạng thái Lỗi</p>
+          <p class="state-desc">Không thể lưu thao tác chấm điểm hoặc giao bài. Vui lòng thử lại.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+        <p>Không gian giảng dạy dành cho giáo viên — Sử Việt Hào Hùng (Nhóm 63).</p>
+      </div>
+      <nav class="footer-links" aria-label="Liên kết chân trang">
+        <a href="../index.html">Trang chủ</a>
+        <a href="student.html">Học sinh</a>
+        <a href="admin-users.html">Quản trị</a>
+      </nav>
+    </div>
+    <div class="footer-inner-bottom">
+      <div class="footer-bottom">
+        <span>© 2026 Sử Việt Hào Hùng · Nhóm 63</span>
+        <span>Hỗ trợ giảng dạy Lịch sử</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
