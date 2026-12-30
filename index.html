@@ -12,3 +12,39 @@
 
 <div id="progress"></div>
 <div class="ambient" id="ambient" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#home">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+        <path d="M16 27V13"/>
+        <path d="M16 18c-4 0-7-3-7-7 4 0 7 3 7 7Z"/>
+        <path d="M16 16c4 0 7-3 7-7-4 0-7 3-7 7Z"/>
+        <path d="M16 13c-2.5 0-4.5-2-4.5-4.5C14 8.5 16 10.5 16 13Z"/>
+        <path d="M16 11c2.5 0 4.5-2 4.5-4.5C18 6.5 16 8.5 16 11Z"/>
+        <path d="M9 27h14"/>
+      </svg>
+      <span class="brand-text"><b>Sử Việt</b> Hào Hùng</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#home" class="active">Trang chủ</a>
+      <a href="#dau-moc">Dòng thời gian</a>
+      <a href="#nhan-vat">Nhân vật</a>
+      <a href="#chang-duong">Văn hoá</a>
+      <a href="#thu-vien">Kho tư liệu</a>
+      <a href="javascript:void(0)" data-action="open-visual">Học qua hình</a>
+      <a href="javascript:void(0)" data-action="open-book">Sổ tay sử</a>
+      <a href="javascript:void(0)" data-action="open-game">Trò chơi</a>
+      <a href="javascript:void(0)" data-action="open-fun">Khám phá</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" data-action="toggle-search" aria-label="Tìm kiếm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <div id="authArea" class="auth-area"></div>
+    </div>
+  </div>
+  <div id="searchPanel" class="search-panel hidden">
+    <input id="searchInput" type="text" placeholder="Tìm bài học, dấu mốc, nhân vật…" autocomplete="off">
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</header>
