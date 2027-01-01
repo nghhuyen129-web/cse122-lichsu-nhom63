@@ -1,21 +1,28 @@
-# cse122-lichsu-nhom63
-Ứng dụng web dòng thời gian lịch sử tương tác (HTML/CSS/JS tĩnh, chạy qua Live Server / GitHub Pages).
+# Nhánh `feature/guest-admin-ui` — Trần Thị Quỳnh
 
-## Phân công & trạng thái hiện tại
-- **Trần Thị Quỳnh (Nhóm trưởng)** — `feature/guest-admin-ui` (PR #2 → `dev`): `pages/auth.html`, `pages/admin-users.html`, `pages/admin-moderation.html`, `js/page.js`, `js/forgot.js`, `js/ai.js`, `css/responsive.css`.
-- **Nghiêm Thu Huyền** — Giao diện sinh viên, CSS design system, dữ liệu mẫu, module timeline tương tác.
-- **Nguyễn Thị Ánh Thơ** — `Feature/ui-tearcher-admin` (PR #1 → `dev`): tài liệu dự án, kiểm thử responsive, giao diện giảng viên/quản trị.
+Phần việc cá nhân của **Trần Thị Quỳnh (Nhóm trưởng)** trong dự án `cse122-lichsu-nhom63`, mở **PR #2 → `dev`**.
 
-## Quy ước nhánh & Pull Request
-- Nhánh phát triển chung: `dev`
-- Mỗi thành viên làm việc trên nhánh riêng và mở PR vào `dev` (chỉ merge sau khi rà soát).
-- Commit message theo dạng: `feat:`, `fix:`, `docs:`, `refactor:`.
+## Các file phụ trách
+- **HTML & CSS:**
+  - `pages/auth.html` — Giao diện đăng nhập / đăng ký (Khách)
+  - `pages/admin-users.html` — Quản lý người dùng (Quản trị)
+  - `pages/admin-moderation.html` — Kiểm duyệt nội dung (Quản trị)
+  - `css/responsive.css` — Responsive cho các trang phụ trách
+- **JavaScript (`js/`):**
+  - `js/ai.js` — Trợ lý hỏi bài (`localAnswer`)
+  - `js/app.js` — Khởi chạy và điều phối ứng dụng
+  - `js/book.js` — Dữ liệu/hiển thị nội dung sách
+  - `js/core.js` — Các hàm lõi dùng chung
+  - `js/explore.js` — Logic phần khám phá lịch sử
+  - `js/forgot.js` — Luồng quên mật khẩu (bản demo)
+  - `js/game.js` — Logic trò chơi/tương tác
+  - `js/lessons.js` — Dữ liệu/hiển thị bài học
+  - `js/page.js` — Nhận diện trang và kiểm tra quyền quản trị (`qt`)
+  - `js/scenes.js` — Quản lý cảnh/màn hình tương tác
+  - `js/visual.js` — Hiệu ứng và hiển thị trực quan
+  - `js/voice.js` — Xử lý giọng nói/âm thanh
 
-## Cách chạy dự án
-1. Clone repository: `git clone <url-repo>`
-2. Chuyển sang nhánh đang làm việc (ví dụ `dev` hoặc `feature/guest-admin-ui`).
-3. Mở dự án bằng VS Code và chạy **Live Server** (mở trực tiếp các file trong `pages/`).
-
-## Minh chứng nộp mốc (LMS)
-- Mốc 2 & Mốc 3: Tham chiếu PR #1, PR #2 và trạng thái thẻ trên bảng công việc LMS.
-- Video giải thích OBS: Mỗi thành viên tự quay 1 trang/luồng phụ trách kèm kiểm tra Console trên Live Server.
+## Cách chạy thử
+1. Chuyển sang nhánh `feature/guest-admin-ui`.
+2. Mở bằng VS Code và chạy **Live Server**.
+3. Mở các file trong `pages/` và kiểm tra Console (`F12`) không báo lỗi.
