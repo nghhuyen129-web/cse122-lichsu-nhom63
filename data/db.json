@@ -1,143 +1,160 @@
 {
-  "project": {
-    "code": "BTL-09",
-    "name": "TimeLine – Hệ thống hỗ trợ giảng dạy và học tập môn Lịch sử",
-    "team": "Nhóm 63",
-    "course": "CSE122-67TTNT02",
-    "branch": "feature/student"
+  "meta": {
+    "branch": "feature/student",
+    "project": "Sử Việt Hào Hùng — BTL-09 TimeLine Lịch sử (Nhóm 63)",
+    "totalLessons": 18,
+    "defaultExamId": "kt15-su"
   },
   "eras": [
     {
-      "id": "bac-thuoc-dau-tranh",
-      "title": "Dựng nước & Chống Bắc thuộc (40 – 938)",
-      "shortLabel": "40 – 938"
+      "years": "TRƯỚC CN – 40",
+      "title": "Hồng Bàng & Bắc thuộc",
+      "desc": "Từ Lạc Long Quân – Âu Cơ đến hơn 1.000 năm đấu tranh chống đô hộ.",
+      "count": 7
     },
     {
-      "id": "tu-chu-dai-viet",
-      "title": "Kỷ nguyên Tự chủ & Đại Việt (939 – 1407)",
-      "shortLabel": "939 – 1407"
+      "years": "938 – 1009",
+      "title": "Ngô – Đinh – Tiền Lê",
+      "desc": "Mở kỷ nguyên độc lập từ Bạch Đằng; thống nhất và giữ yên bờ cõi.",
+      "count": 5
     },
     {
-      "id": "can-hien-dai",
-      "title": "Cận – Hiện đại (1858 – 1954)",
-      "shortLabel": "1858 – 1954"
+      "years": "1010 – 1407",
+      "title": "Lý – Trần – Hồ",
+      "desc": "Thăng Long thành kinh đô, ba lần đánh tan Nguyên – Mông.",
+      "count": 8
+    },
+    {
+      "years": "1428 – NAY",
+      "title": "Lê – Nguyễn & Cận hiện đại",
+      "desc": "Từ Lam Sơn đến Điện Biên Phủ và công cuộc Đổi mới.",
+      "count": 9
     }
   ],
-  "events": [
-    {
-      "id": "evt-hai-ba-trung",
-      "eraId": "bac-thuoc-dau-tranh",
-      "year": "40 – 43 CN",
-      "title": "Khởi nghĩa Hai Bà Trưng",
-      "location": "Hát Môn – Mê Linh",
-      "summary": "Trưng Trắc và Trưng Nhị dựng cờ khởi nghĩa, hạ 65 thành trì, lập chính quyền độc lập đầu tiên.",
-      "keyPoint": "Mùa xuân năm 40 khởi nghĩa ở Hát Môn; Trưng Trắc xưng vương đóng đô ở Mê Linh; năm 43 hy sinh ở Cấm Khê.",
-      "flashcard": {
-        "question": "Hai Bà Trưng hạ được bao nhiêu thành trì và đóng đô ở đâu?",
-        "answer": "Hạ 65 thành trì; Trưng Trắc xưng vương và đóng đô ở Mê Linh (năm 40)."
-      },
-      "quiz": {
-        "question": "Khởi nghĩa Hai Bà Trưng bùng nổ vào mùa xuân năm nào tại Hát Môn?",
-        "options": [
-          "Năm 40",
-          "Năm 938",
-          "Năm 1288",
-          "Năm 1954"
+  "lessonOrder": [
+    "van-lang",
+    "hai-ba-trung",
+    "ly-bi",
+    "bach-dang",
+    "dinh-bo-linh",
+    "le-hoan",
+    "doi-do",
+    "nhu-nguyet",
+    "mong-nguyen",
+    "lam-son",
+    "rach-gam",
+    "quang-trung",
+    "can-vuong",
+    "cuu-nuoc",
+    "cach-mang-thang-tam",
+    "dien-bien-phu",
+    "ho-chi-minh-1975",
+    "doi-moi"
+  ],
+  "exam": {
+    "id": "kt15-su",
+    "title": "Kiểm tra 15 phút — Dòng chảy lịch sử",
+    "minutes": 15,
+    "maxWarn": 3,
+    "questions": [
+      {
+        "id": "q0",
+        "q": "Chiến dịch Điện Biên Phủ kéo dài bao lâu?",
+        "o": [
+          "36 ngày đêm",
+          "46 ngày đêm",
+          "56 ngày đêm",
+          "66 ngày đêm"
         ],
-        "correctIndex": 0,
-        "explanation": "Khởi nghĩa Hai Bà Trưng bùng nổ vào mùa xuân năm 40 tại Hát Môn."
-      }
-    },
-    {
-      "id": "evt-bach-dang-938",
-      "eraId": "bac-thuoc-dau-tranh",
-      "year": "938",
-      "title": "Chiến thắng Bạch Đằng của Ngô Quyền",
-      "location": "Sông Bạch Đằng",
-      "summary": "Ngô Quyền sử dụng bãi cọc gỗ bịt sắt kết hợp thủy triều đánh tan quân Nam Hán, chấm dứt hơn 1.000 năm Bắc thuộc.",
-      "keyPoint": "Năm 938 đại thắng Nam Hán trên sông Bạch Đằng; năm 939 Ngô Quyền xưng vương, mở kỷ nguyên độc lập.",
-      "flashcard": {
-        "question": "Nghệ thuật quân sự nổi bật nhất của Ngô Quyền trên sông Bạch Đằng năm 938 là gì?",
-        "answer": "Đóng cọc gỗ bịt sắt ngầm dưới sông, nhử địch vào khi triều lên và phản công lúc triều rút."
+        "a": 2
       },
-      "quiz": {
-        "question": "Chiến thắng Bạch Đằng năm 938 gắn với nhân vật lịch sử nào?",
-        "options": [
-          "Trần Quốc Tuấn",
-          "Ngô Quyền",
-          "Võ Nguyên Giáp",
-          "Trưng Trắc"
-        ],
-        "correctIndex": 1,
-        "explanation": "Ngô Quyền lãnh đạo trận Bạch Đằng năm 938 đánh bại quân Nam Hán."
-      }
-    },
-    {
-      "id": "evt-bach-dang-1288",
-      "eraId": "tu-chu-dai-viet",
-      "year": "1288",
-      "title": "Chiến thắng Bạch Đằng lần thứ ba",
-      "location": "Sông Bạch Đằng",
-      "summary": "Trần Quốc Tuấn chỉ huy quân dân Đại Việt phá tan đoàn thuyền lương và thủy quân Nguyên – Mông.",
-      "keyPoint": "Kết hợp trận địa cọc ngầm với hỏa công và phục kích của bộ binh – thủy binh nhà Trần.",
-      "flashcard": {
-        "question": "Trận Bạch Đằng năm 1288 diễn ra dưới thời vương triều nào?",
-        "answer": "Thời nhà Trần, do Hưng Đạo Đại Vương Trần Quốc Tuấn chỉ huy."
-      },
-      "quiz": {
-        "question": "Trận Bạch Đằng năm 1288 đánh bại quân xâm lược nào?",
-        "options": [
-          "Quân Nam Hán",
-          "Quân Tống",
-          "Quân Nguyên – Mông",
-          "Thực dân Pháp"
-        ],
-        "correctIndex": 2,
-        "explanation": "Năm 1288, quân dân nhà Trần đánh bại đạo thủy quân và thuyền lương Nguyên – Mông trên sông Bạch Đằng."
-      }
-    },
-    {
-      "id": "evt-dien-bien-phu-1954",
-      "eraId": "can-hien-dai",
-      "year": "13/03 – 07/05/1954",
-      "title": "Chiến dịch Điện Biên Phủ",
-      "location": "Mường Thanh – Điện Biên Phủ",
-      "summary": "56 ngày đêm 'đánh chắc, thắng chắc' đập tan tập đoàn cứ điểm Điện Biên Phủ của thực dân Pháp.",
-      "keyPoint": "Cờ Quyết chiến – Quyết thắng tung bay chiều 07/05/1954; góp phần dẫn tới Hiệp định Genève (21/07/1954).",
-      "flashcard": {
-        "question": "Chiến dịch Điện Biên Phủ kéo dài bao nhiêu ngày đêm và kết thúc thắng lợi ngày nào?",
-        "answer": "Kéo dài 56 ngày đêm (13/03 – 07/05/1954), cờ chiến thắng tung bay ngày 07/05/1954."
-      },
-      "quiz": {
-        "question": "Phương án tác chiến được chọn trong Chiến dịch Điện Biên Phủ là gì?",
-        "options": [
+      {
+        "id": "q1",
+        "q": "Phương án tác chiến ở Điện Biên Phủ?",
+        "o": [
           "Đánh nhanh, thắng nhanh",
           "Đánh chắc, thắng chắc",
-          "Phòng ngự trận địa tĩnh",
-          "Rút lui bảo toàn lực lượng"
+          "Vườn không nhà trống",
+          "Du kích kéo dài"
         ],
-        "correctIndex": 1,
-        "explanation": "Bộ Chính trị và Đại tướng Võ Nguyên Giáp quyết định phương án 'đánh chắc, thắng chắc'."
-      }
-    }
-  ],
-  "studentProgress": {
-    "completedEventIds": [
-      "evt-hai-ba-trung",
-      "evt-bach-dang-938"
-    ],
-    "assignments": [
-      {
-        "id": "asg-01",
-        "title": "Tóm tắt diễn biến trận Bạch Đằng 938",
-        "deadline": "2026-12-20",
-        "status": "Chờ nộp"
+        "a": 1
       },
       {
-        "id": "asg-02",
-        "title": "So sánh yếu tố bất ngờ Điện Biên Phủ 1954",
-        "deadline": "2026-12-27",
-        "status": "Đã nộp"
+        "id": "q2",
+        "q": "Hiệp định Genève ký ngày nào?",
+        "o": [
+          "7/5/1954",
+          "8/5/1954",
+          "21/7/1954",
+          "13/3/1954"
+        ],
+        "a": 2
+      },
+      {
+        "id": "q3",
+        "q": "Trận Bạch Đằng của Ngô Quyền năm nào?",
+        "o": [
+          "40",
+          "938",
+          "981",
+          "1288"
+        ],
+        "a": 1
+      },
+      {
+        "id": "q4",
+        "q": "Yếu tố then chốt ở Bạch Đằng 938?",
+        "o": [
+          "Pháo binh",
+          "Bãi cọc bịt sắt kết hợp thủy triều",
+          "Kỵ binh",
+          "Viện binh"
+        ],
+        "a": 1
+      },
+      {
+        "id": "q5",
+        "q": "Năm 939 Ngô Quyền đóng đô ở đâu?",
+        "o": [
+          "Hoa Lư",
+          "Thăng Long",
+          "Cổ Loa",
+          "Mê Linh"
+        ],
+        "a": 2
+      },
+      {
+        "id": "q6",
+        "q": "Khởi nghĩa Hai Bà Trưng bùng nổ tại đâu?",
+        "o": [
+          "Hát Môn",
+          "Cấm Khê",
+          "Cổ Loa",
+          "Bạch Đằng"
+        ],
+        "a": 0
+      },
+      {
+        "id": "q7",
+        "q": "Hai Bà hạ bao nhiêu thành trì?",
+        "o": [
+          "45",
+          "55",
+          "65",
+          "75"
+        ],
+        "a": 2
+      },
+      {
+        "id": "q8",
+        "q": "Hai Bà hy sinh năm 43 ở đâu?",
+        "o": [
+          "Hát Môn",
+          "Mê Linh",
+          "Cấm Khê",
+          "Cổ Loa"
+        ],
+        "a": 2
       }
     ]
   }
