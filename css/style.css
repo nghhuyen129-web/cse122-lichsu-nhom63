@@ -557,3 +557,33 @@ mark{background:#F5E3C4;padding:0 3px;border-radius:3px}
 
 .vn{display:block;height:55vh;max-width:100%;margin:auto}
 .vn g{cursor:pointer}
+
+/* ===== Họa tiết và hiệu ứng ===== */
+#dau-moc,#nhan-vat{position:relative;overflow:hidden;isolation:isolate}
+.drum{position:absolute;z-index:-1;width:min(520px,90vw);right:-130px;top:-90px;color:var(--gold-deep);opacity:.22;pointer-events:none;animation:spin 120s linear infinite}
+#nhan-vat .drum{right:auto;left:-150px}
+.ticker{border-block:6px solid;border-image:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--red) 14px 20px) 6}
+@media(min-width:1101px) and (max-width:1500px){header nav{gap:10px!important}header nav a{font-size:.76rem!important;white-space:nowrap}}
+.lotus{display:flex;align-items:center;gap:14px;margin:0 0 18px;color:var(--red)}
+.lotus::before,.lotus::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.lotus svg{width:64px}
+.lesson-card,.person,.ms-card{position:relative;transition:transform .25s,box-shadow .25s}
+.lesson-card::before,.person::before{content:"";position:absolute;top:8px;right:8px;width:22px;height:22px;border-top:2px solid var(--gold);border-right:2px solid var(--gold)}
+.lesson-card:hover,.person:hover,.ms-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(78,46,27,.2)}
+.person .mono{box-shadow:0 0 0 3px var(--surface),0 0 0 5px var(--gold)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.drum{animation:none}.lesson-card,.person,.ms-card{transition:none}}
+.fx-layer{position:fixed;inset:0;pointer-events:none;z-index:45;overflow:hidden}
+.petal{position:absolute;top:-30px;width:14px;height:18px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#f7b7c3,#d9536f);opacity:.85;animation:fall linear infinite}
+.petal.star{background:none;color:#d4a017;font-size:18px}
+.spark{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:99}
+.fx-toggle{position:fixed;left:14px;bottom:14px;z-index:40}
+.fx-on .hero h1 em{background:linear-gradient(90deg,#7a3b28,#d4a017,#c0392b,#7a3b28);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+.fx-on .hero .btn-primary,.fx-on .ai-fab{animation:glow 1.8s ease-in-out infinite}
+.fx-on .drum{opacity:.38;animation-duration:50s}
+.fx-on .lotus svg{animation:bloom 2.4s ease-in-out infinite}
+@keyframes fall{25%{translate:40px 27vh}50%{translate:-20px 54vh}to{translate:30px 108vh;rotate:540deg}}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes glow{50%{box-shadow:0 0 0 8px rgba(212,160,23,.25),0 0 28px rgba(212,160,23,.8)}}
+@keyframes bloom{50%{scale:1.25}}
+@media(min-width:1101px) and (max-width:1700px){header nav{flex-wrap:wrap;min-width:0;row-gap:2px}#authArea{flex-shrink:0;white-space:nowrap}}
