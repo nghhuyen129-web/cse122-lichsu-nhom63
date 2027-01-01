@@ -1,4 +1,4 @@
-/* ===== Quên mật khẩu (bản demo, không gửi email thật) ===== */
+/* Quên mật khẩu (bản demo, không gửi email thật) */
 function openForgot(){
   let user=null, code="";
   openModal(`
