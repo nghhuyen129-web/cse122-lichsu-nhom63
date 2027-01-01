@@ -1,8 +1,6 @@
-@media (max-width: 1020px) {
-  .lesson-grid { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 720px) {
-  .lesson-grid, .kpis { grid-template-columns: 1fr; }
-  .header-inner { padding: 0 12px; gap: 10px; }
-  .workspace { padding: 20px 14px 56px; }
-}
+@media print{body.exam-on>*{display:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}.trail{display:none}}
+@media(min-width:1101px) and (max-width:1500px){header nav{gap:10px}header nav a{font-size:.76rem}}
+@media(max-width:1020px){.era-grid,.people-grid,.lesson-grid,.role-grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}}
+@media(max-width:820px){.main-nav,.user-name,.hero-caption.right{display:none}.header-tools{margin-left:auto}.hero{min-height:480px}.lesson-layout{grid-template-columns:1fr}.lesson-toc{position:static;display:flex;flex-wrap:wrap;gap:6px}.lesson-toc .tt{width:100%}.grade-grid{grid-template-columns:80px 1fr}.grade-grid .btn{grid-column:1/-1;justify-self:start}}
+@media(max-width:620px){body{font-size:15px}.era-grid,.people-grid,.lesson-grid,.role-grid,.guest-era,.kpis,.account-list{grid-template-columns:1fr}.role-chip,.hero-caption.left{display:none}.header-inner{padding:0 12px;height:64px;gap:8px}.auth-area .btn{padding:7px 9px;font-size:.75rem}table.admin{min-width:600px}}
