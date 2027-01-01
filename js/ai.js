@@ -1,4 +1,4 @@
-/* ===== Trợ lý hỏi bài ===== */
+/*Trợ lý hỏi bài */
 const aiChat=[];
 let aiBusy=false;
 function plain(s){ return s.replace(/<[^>]+>/g,"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d"); }
