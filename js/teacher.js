@@ -1,4 +1,32 @@
-const PLANS = {
+export function createTeacherApp({ mountEl, db }) {
+  const state = {
+    plans: JSON.parse(localStorage.getItem(STORAGE_KEYS.plans)) || db.plans || DEFAULT_PLANS,
+    tasks: JSON.parse(localStorage.getItem(STORAGE_KEYS.tasks)) || [],
+    subs: JSON.parse(localStorage.getItem(STORAGE_KEYS.subs)) || [],
+    exam: JSON.parse(localStorage.getItem(STORAGE_KEYS.exam)) || null,
+    activeTab: "plans"
+  };
+
+  const save = () => {
+    localStorage.setItem(STORAGE_KEYS.plans, JSON.stringify(state.plans));
+    localStorage.setItem(STORAGE_KEYS.tasks, JSON.stringify(state.tasks));
+    localStorage.setItem(STORAGE_KEYS.subs, JSON.stringify(state.subs));
+  };
+
+  const esc = (s) =>
+    String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function notify(msg) {
+    const toast = document.getElementById("toast");
+    if (toast) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2400);
+    } else {
+      alert(msg);
+    }
+  }
+  const PLANS = {
   "dien-bien-phu": {
     title:"Chiến dịch Điện Biên Phủ",
     grade:"Lịch sử 11 · Tiết 47", duration:"45 phút",
