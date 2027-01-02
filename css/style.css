@@ -596,3 +596,9 @@ mark{background:#F5E3C4;padding:0 3px;border-radius:3px}
 .states-demo .state-loading { border-top-color: #b8860b; }
 .states-demo .state-success { border-top-color: #2f6b3a; }
 .states-demo .state-error { border-top-color: #9c2f26; }
+
+.live-search { width: 100%; max-width: 360px; padding: 10px; margin: 8px 0; border: 1px solid #b9a57c; border-radius: 8px; }
+.live-state { padding: 12px; border-radius: 8px; font-weight: 600; }
+.live-state.is-empty { background: #f1f1f1; border: 2px dashed #888; color: #444; }
+.live-state.is-success { background: #e3f4e6; border: 2px solid #2f6b3a; color: #1f4d29; }
+[hidden] { display: none !important; }
