@@ -602,3 +602,10 @@ mark{background:#F5E3C4;padding:0 3px;border-radius:3px}
 .live-state.is-empty { background: #f1f1f1; border: 2px dashed #888; color: #444; }
 .live-state.is-success { background: #e3f4e6; border: 2px solid #2f6b3a; color: #1f4d29; }
 [hidden] { display: none !important; }
+
+/* Trang kiểm duyệt trong trang chủ */
+[hidden] { display: none !important; }
+#modPage .dash-band { position: relative; overflow: hidden; isolation: isolate; }
+#modPage .drum { top: -110px; right: -90px; width: 380px; }
+@media (min-width: 900px) { #modPage .filter-bar { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 12px; align-items: end; } }
+@media (min-width: 1101px) and (max-width: 1500px) { header nav { gap: 7px !important; } header nav a { font-size: .73rem !important; } }

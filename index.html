@@ -36,7 +36,8 @@
       <a href="javascript:void(0)" data-action="open-book">Sổ tay sử</a>
       <a href="javascript:void(0)" data-action="open-game">Trò chơi</a>
       <a href="javascript:void(0)" data-action="open-fun">Khám phá</a>
-    </nav>
+    <a href="javascript:void(0)" id="modLink">Kiểm duyệt</a>
+</nav>
     <div class="header-tools">
       <button class="icon-btn" data-action="toggle-search" aria-label="Tìm kiếm">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -330,6 +331,146 @@
 
 <section id="appPage" class="hidden"><div id="appView"></div></section>
 
+<main class="workspace" id="modPage" hidden>
+    <section class="dash-band" aria-labelledby="md-moderation-heading">
+      <div class="grow">
+        <p class="overline">Không gian quản trị · Kiểm duyệt nội dung</p>
+        <h1 id="md-moderation-heading">Kiểm Duyệt Kho Tư Liệu &amp; Sự Kiện Lịch Sử</h1>
+        <p class="sub">
+          Rà soát độ chính xác của mốc thời gian, nhân vật, bài tập và giáo án do học sinh hoặc giáo viên gửi lên trước khi đưa vào kho tư liệu chung.
+        </p>
+      </div>
+      <span class="badge open">4 mục chờ duyệt</span>
+    </section>
+
+    <section class="kpis" aria-label="Thống kê kiểm duyệt">
+      <div class="kpi">
+        <b>4</b>
+        <span>Đang chờ duyệt</span>
+      </div>
+      <div class="kpi">
+        <b>2</b>
+        <span>Đã duyệt hôm nay</span>
+      </div>
+      <div class="kpi">
+        <b>1</b>
+        <span>Cần chỉnh sửa</span>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="md-pending-list-heading">
+      <h2 id="md-pending-list-heading">Danh sách tư liệu &amp; sự kiện chờ kiểm duyệt</h2>
+      <p class="psub">Lọc theo loại nội dung, giai đoạn lịch sử hoặc trạng thái kiểm duyệt.</p>
+
+      <form class="filter-bar" aria-label="Bộ lọc kiểm duyệt tư liệu">
+        <div class="field">
+          <label for="md-mod-search">Từ khóa</label>
+          <input id="md-mod-search" name="q" type="search" placeholder="Tìm theo tên tư liệu, người gửi, mốc năm..." />
+        </div>
+        <div class="field">
+          <label for="md-mod-type">Loại tư liệu</label>
+          <select id="md-mod-type" name="type">
+            <option value="all">Tất cả loại</option>
+            <option value="mindmap">Sơ đồ tư duy</option>
+            <option value="essay">Bài viết / Cảm nhận</option>
+            <option value="lesson-plan">Giáo án</option>
+            <option value="event">Sự kiện / Dấu mốc</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="md-mod-status">Trạng thái</label>
+          <select id="md-mod-status" name="status">
+            <option value="pending">Chờ duyệt</option>
+            <option value="approved">Đã duyệt</option>
+            <option value="rejected">Từ chối</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Lọc</button>
+      </form>
+
+      <article class="pending-card">
+        <div class="meta">Bài tập · Sơ đồ tư duy · Minh Anh (Học sinh) · 29/11 · 20:15</div>
+        <div class="row">
+          <h3>Sơ đồ tư duy: Ba đợt tiến công Điện Biên Phủ</h3>
+          <span class="badge open">Chờ duyệt</span>
+        </div>
+        <p>
+          Tổng hợp diễn biến chiến dịch 56 ngày đêm (13/3 – 7/5/1954), các cứ điểm Him Lam, Độc Lập, Đồi A1 và thời điểm kết thúc chiến dịch.
+        </p>
+        <div class="row">
+          <button type="button" class="btn btn-primary small">Duyệt</button>
+          <button type="button" class="btn danger small">Từ chối</button>
+        </div>
+      </article>
+
+      <article class="pending-card">
+        <div class="meta">Bài viết · Cảm nhận · Hải Yến (Học sinh) · 30/11 · 21:04</div>
+        <div class="row">
+          <h3>Cảm nhận: Bạch Đằng — tiếng sóng ngàn năm</h3>
+          <span class="badge open">Chờ duyệt</span>
+        </div>
+        <p>
+          Bài viết phân tích nghệ thuật đóng cọc gỗ bịt sắt, lợi dụng thủy triều của Ngô Quyền năm 938 và ý nghĩa mở đầu kỷ nguyên độc lập.
+        </p>
+        <div class="row">
+          <button type="button" class="btn btn-primary small">Duyệt</button>
+          <button type="button" class="btn danger small">Từ chối</button>
+        </div>
+      </article>
+
+      <article class="pending-card">
+        <div class="meta">Giáo án · Thầy Quốc Bảo (Giáo viên) · 01/12 · 07:48</div>
+        <div class="row">
+          <h3>Giáo án: Khởi nghĩa Hai Bà Trưng (tiết 2)</h3>
+          <span class="badge open">Chờ duyệt</span>
+        </div>
+        <p>
+          Kế hoạch hoạt động nhóm về cuộc khởi nghĩa mùa xuân năm 40 tại Hát Môn, hạ 65 thành, đóng đô Mê Linh và cuộc kháng chiến năm 42–43.
+        </p>
+        <div class="row">
+          <button type="button" class="btn btn-primary small">Duyệt</button>
+          <button type="button" class="btn danger small">Từ chối</button>
+        </div>
+      </article>
+
+      <article class="pending-card">
+        <div class="meta">Bài tập · Sơ đồ tư duy · Trần Gia Hân (Học sinh) · 02/12 · 19:40</div>
+        <div class="row">
+          <h3>Sơ đồ tư duy: Bạch Đằng 938</h3>
+          <span class="badge open">Chờ duyệt</span>
+        </div>
+        <p>
+          Hệ thống hóa bối cảnh Kiều Công Tiễn – Nam Hán, thế trận mai phục trên sông Bạch Đằng và kết quả năm 938 – 939.
+        </p>
+        <div class="row">
+          <button type="button" class="btn btn-primary small">Duyệt</button>
+          <button type="button" class="btn danger small">Từ chối</button>
+        </div>
+      </article>
+
+      <div class="states-section" aria-label="Các trạng thái kiểm duyệt tư liệu">
+        <p class="small muted">Trạng thái giao diện (Rỗng · Đang tải · Thành công · Lỗi):</p>
+        <div class="states-grid">
+          <div class="state-box state-empty">
+            <p class="state-title">Trạng thái Rỗng</p>
+            <p class="state-desc">Hiện không còn tư liệu hoặc sự kiện lịch sử nào đang chờ duyệt.</p>
+          </div>
+          <div class="state-box state-loading" role="status" aria-live="polite">
+            <p class="state-title">Trạng thái Đang tải</p>
+            <p class="state-desc">Đang tải danh sách tư liệu và thông tin tác giả gửi lên...</p>
+          </div>
+          <div class="state-box state-success">
+            <p class="state-title">Trạng thái Thành công</p>
+            <p class="state-desc">Đã cập nhật trạng thái duyệt/từ chối và ghi nhận vào nhật ký kiểm duyệt.</p>
+          </div>
+          <div class="state-box state-error" role="alert">
+            <p class="state-title">Trạng thái Lỗi</p>
+            <p class="state-desc">Không thể lưu kết quả kiểm duyệt do lỗi kết nối. Vui lòng thử lại.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">
@@ -370,5 +511,6 @@
 <script src="js/extra.js"></script>
 <script src="js/theory.js"></script>
 <script src="js/states.js"></script>
+<script src="js/moderation.js"></script>
 </body>
 </html>
