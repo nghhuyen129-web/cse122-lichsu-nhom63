@@ -588,3 +588,11 @@ mark{background:#F5E3C4;padding:0 3px;border-radius:3px}
 @keyframes bloom{50%{scale:1.25}}
 
 .theory { line-height: 1.8; text-align: justify; margin-bottom: 10px; }
+
+/* Bốn trạng thái giao diện */
+.states-demo { max-width: 1100px; margin: 32px auto; padding: 0 16px; }
+.states-demo .states-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.states-demo .state-box { padding: 14px; border: 1px solid #d8c7a5; border-top: 5px solid #888; border-radius: 10px; background: #fffdf7; color: #2b1a10; }
+.states-demo .state-loading { border-top-color: #b8860b; }
+.states-demo .state-success { border-top-color: #2f6b3a; }
+.states-demo .state-error { border-top-color: #9c2f26; }
